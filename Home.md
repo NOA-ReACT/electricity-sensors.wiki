@@ -9,7 +9,7 @@ For the purpose of profiling the electrical properties of the Earth's atmosphere
 
 The first sensor is a new miniaturized iteration of the commercial fieldmill electrometer type of sensor, such as the JCI 131 Electrostatic Fieldmeter or the EFM-100 Electric Field Mill. It is designed to measure the atmospheric **Electric field** strengths from fair weather values of ~150 V/m to a few kV/m.
 
-## Space Charge Sensor
+## Space Charge Sensor:
 ![charge_sensor1](https://user-images.githubusercontent.com/95935309/195123419-75707825-2401-4675-9f84-1b4f4aaba8a2.jpg)
 ![charge_sensor3](https://user-images.githubusercontent.com/95935309/195123455-cbbd33cd-4502-460e-bb2e-62c0c193936b.jpg)
 
