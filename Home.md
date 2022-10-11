@@ -11,7 +11,6 @@ The specific versions were designed, assembled and calibrated in the National Ob
 
 ![minimills resized](https://user-images.githubusercontent.com/95935309/195138951-58c3aa9a-4506-42d6-9eca-a6bc7e02df9d.jpg)
 
-
 The first sensor is a new miniaturized iteration of the commercial fieldmill electrometer type of sensor, such as the JCI 131 Electrostatic Fieldmeter or the EFM-100 Electric Field Mill. It is designed to measure the atmospheric **Electric field** strengths from fair weather values of ~150 $V/m$ to a few $kV/m$.
 
 ## ⤐ Space Charge Sensor:
