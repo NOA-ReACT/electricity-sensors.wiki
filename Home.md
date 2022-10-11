@@ -1,7 +1,9 @@
 # Welcome to the **Atmospheric Εlectricity sensors** wiki!
 (_wiki page under development_..)
 
-For the purpose of profiling the electrical properties of the Earth's atmosphere, we have implemented a set of low-cost, disposable and easily reproducible sensors which were integrated for the deployment in balloon-borne platforms, such as the GRAW DFM-09 meteorological radiosondes, but can be easily reconfigured for other XDATA-compatible ones. The specific versions were designed, assembled and calibrated in the National Observatory of Athens under the framework of the [D-TECT](https://d-tect.space.noa.gr) ERC scientific project and were mass produced by the electricity-sensors team for multiple radiosonde launches during the [ASKOS 2022](https://askos.space.noa.gr) experimental campaign in Cape Verde.
+For the purpose of profiling the electrical properties of the Earth's atmosphere, we have implemented a set of low-cost, disposable and easily reproducible sensors which were integrated for the deployment in balloon-borne platforms, such as the GRAW DFM-09 meteorological radiosondes, but can be easily reconfigured for other XDATA-compatible ones. 
+
+The specific versions were designed, assembled and calibrated in the National Observatory of Athens under the framework of the [D-TECT](https://d-tect.space.noa.gr) ERC scientific project and were mass produced by the electricity-sensors team for multiple radiosonde launches during the [ASKOS 2022](https://askos.space.noa.gr) experimental campaign in Cape Verde.
 
 
 ## ⤐ Miniature Field-Mill Electrometer (MiniMill):
